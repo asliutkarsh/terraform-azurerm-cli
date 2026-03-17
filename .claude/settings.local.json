@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd D:\\\\Code\\\\Trae\\\\terraform-azurerm-cli:*)",
+      "Bash",
+      "Bash(python:*)",
+      "Bash(curl:*)",
+      "Bash(cd \"D:\\\\Code\\\\Trae\\\\terraform-azurerm-cli\" && pip install pytest pytest-mock -q && python -m pytest tests/ -v 2>&1)"
+    ]
+  }
+}
